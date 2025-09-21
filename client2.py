@@ -15,5 +15,5 @@ def receive_commands(sock):
 client_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 server_address = ('127.0.0.1', 2001)
 
-threading.Thread(target=send_heartbeat, args=(client_socket, server_address))
+threading.Thread(target=send_heartbeat, args=(client_socket, server_address), daemon=True).start()
 receive_commands(client_socket)

@@ -1,3 +1,5 @@
+#Question 2: Send a heartbeat from client side and server will send commands to client entered and 
+# Queued Manually Threading Concept used in this Question
 import socket 
 import threading
 
